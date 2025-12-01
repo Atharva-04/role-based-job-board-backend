@@ -66,5 +66,3 @@ Apply-to-job workflow
 ✨ More improvements planned soon.
 
 ---
-
-If you want, I can also generate a `README.md` file automatically in your project folder — just say the word 😎

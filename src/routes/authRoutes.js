@@ -10,7 +10,7 @@ router.post("/register", (req, res) => {
 
 router.post("/login", (req, res) => {
   res.json({
-    token: "FAKE.JWT.TOKEN",
+    token: "{JWT_TOKEN}",
     role: req.body.role || "candidate"
   });
 });
